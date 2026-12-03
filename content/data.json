@@ -1,0 +1,14 @@
+{
+ "links":{"SoundBetter":"https://soundbetter.com/profiles/754557-gett1","Instagram":"https://www.instagram.com/gett_1/","YouTube":"https://www.youtube.com/@gettone2532","Spotify":"https://open.spotify.com/playlist/3w1hCkesU42xNmFReg8lwS","GitHub":"https://github.com/gett1","Gumroad":"https://gett1.gumroad.com/l/SkeuomorphicPannerunpluginVST3","Email":"mailto:gettonaizerr@gmail.com"},
+ "plugins":[
+ {"name":"Skeuomorphic Space Panner","type":"SPATIAL AUDIO","status":"Released","version":"1.1.0","art":"space","it":"Un panner stereo per modellare panorama, altezza percepita, profondità e prime riflessioni della stanza virtuale.","en":"A stereo panner for shaping panorama, perceived height, depth and early reflections in a virtual room.","platform":"Windows · VST3 / macOS · AU, VST3, Standalone","repo":"https://github.com/gett1/Skeuomorphic-Space-Panner-2","product":"https://gett1.gumroad.com/l/SkeuomorphicPannerunpluginVST3","cover":"https://public-files.gumroad.com/f1wjyqbazcf20uly6h4e9cc0ofqn"},
+ {"name":"gett1 Dance","type":"MUSIC VISUALS","status":"Open source","version":"Win 0.4.1 / Mac 0.4.4","art":"dance","it":"Una mascotte animata che segue il tempo della DAW, con dodici coreografie e una finestra separata. Il segnale audio rimane invariato.","en":"An animated mascot in sync with your DAW, featuring twelve choreographies and a separate window. Audio passes through unchanged.","platform":"Windows · VST3 / macOS · AU, VST3","repo":"https://github.com/gett1/gett1-dance"},
+ {"name":"MixScope AI","type":"MIX ANALYSIS","status":"In development","art":"scope","it":"Ricerca su loudness, dinamica, stereo, reference e feedback visivo per il mix.","en":"Research into loudness, dynamics, stereo, references and visual feedback for mixing."},
+ {"name":"GETT1 FX LAB","type":"CREATIVE DSP","status":"Concept","art":"fx","it":"Un progetto di effetti creativi: reverse, stutter, vocal chop, glitch e trasformazioni del segnale.","en":"A creative effects concept exploring reverse, stutter, vocal chops, glitch and signal transformation."},
+ {"name":"GETT1 TIGHT","type":"TIMING & GROOVE","status":"Concept","art":"tight","it":"Un progetto di editing temporale orientato al groove e alla musicalità.","en":"A timing-editing concept focused on groove and musical feel."}
+ ],
+ "music":[],
+ "gallery":[],
+ "comparisons":[],
+ "gear":["Ableton Live 12","Focusrite Scarlett 2i2 · 3rd Gen","RØDE NT1","HIFIMAN Sundara","Pioneer DM-50","SoundID Reference","FabFilter Pro-L 2","iZotope Ozone","The God Particle","Master Plan"]
+}
