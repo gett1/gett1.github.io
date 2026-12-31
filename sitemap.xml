@@ -1,1 +1,123 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://gett1.github.io/it/</loc></url><url><loc>https://gett1.github.io/it/music/</loc></url><url><loc>https://gett1.github.io/it/plugins/</loc></url><url><loc>https://gett1.github.io/it/expertise/</loc></url><url><loc>https://gett1.github.io/it/about/</loc></url><url><loc>https://gett1.github.io/it/studio/</loc></url><url><loc>https://gett1.github.io/it/media/</loc></url><url><loc>https://gett1.github.io/it/development/</loc></url><url><loc>https://gett1.github.io/it/delivery/</loc></url><url><loc>https://gett1.github.io/it/contact/</loc></url><url><loc>https://gett1.github.io/en/</loc></url><url><loc>https://gett1.github.io/en/music/</loc></url><url><loc>https://gett1.github.io/en/plugins/</loc></url><url><loc>https://gett1.github.io/en/expertise/</loc></url><url><loc>https://gett1.github.io/en/about/</loc></url><url><loc>https://gett1.github.io/en/studio/</loc></url><url><loc>https://gett1.github.io/en/media/</loc></url><url><loc>https://gett1.github.io/en/development/</loc></url><url><loc>https://gett1.github.io/en/delivery/</loc></url><url><loc>https://gett1.github.io/en/contact/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://gett1.github.io/it/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/it/music/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/music/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/music/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/music/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/it/plugins/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/plugins/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/plugins/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/plugins/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/it/expertise/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/expertise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/expertise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/expertise/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/it/about/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/about/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/it/studio/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/studio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/studio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/studio/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/it/media/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/media/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/media/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/it/development/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/development/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/development/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/it/delivery/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/delivery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/delivery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/delivery/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/it/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/contact/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/en/music/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/music/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/music/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/music/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/en/plugins/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/plugins/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/plugins/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/plugins/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/en/expertise/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/expertise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/expertise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/expertise/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/about/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/en/studio/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/studio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/studio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/studio/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/en/media/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/media/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/media/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/en/development/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/development/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/development/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/en/delivery/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/delivery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/delivery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/delivery/"/>
+  </url>
+  <url>
+    <loc>https://gett1.github.io/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gett1.github.io/it/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gett1.github.io/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/contact/"/>
+  </url>
+</urlset>

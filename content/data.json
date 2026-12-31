@@ -5,30 +5,48 @@
     "YouTube": "https://www.youtube.com/@gettone2532",
     "Spotify": "https://open.spotify.com/playlist/3w1hCkesU42xNmFReg8lwS",
     "GitHub": "https://github.com/gett1",
-    "Gumroad": "https://gett1.gumroad.com/l/SkeuomorphicPannerunpluginVST3",
+    "Gumroad": "https://gett1.gumroad.com/",
     "Email": "mailto:gettonaizerr@gmail.com"
   },
   "plugins": [
     {
       "name": "Skeuomorphic Space Panner",
       "type": "SPATIAL AUDIO",
-      "status": "Released",
-      "version": "1.1.0",
+      "status": "FREE",
+      "version": "1.2.0",
       "art": "space",
-      "it": "Controlla panorama, altezza percepita e profondità con il pad spaziale. Modella le prime riflessioni con SIZE, WIDTH e SEND e scegli tra cinque ambienti grafici e sonori.",
-      "en": "Shape panorama, perceived height and depth with the spatial pad. Model early reflections with SIZE, WIDTH and SEND, and explore five visual and sonic environments.",
-      "platform": "Windows · VST3 / macOS · AU, VST3, Standalone",
-      "repo": "https://github.com/gett1/Skeuomorphic-Space-Panner-2",
+      "it": "Effetto stereo creativo per mixing, produzione e sound design. Posiziona le sorgenti sul pad XY, regola la profondità e modella l’immagine con Rotation, Spread e quattro nodi Early Reflections.",
+      "en": "A creative stereo effect for mixing, production and sound design. Place sounds on the XY pad, adjust depth and shape the image with Rotation, Spread and four Early Reflections nodes.",
+      "platform": "Windows x64 · VST3 | macOS 12+ (Apple Silicon / Intel) · VST3, AU, Standalone",
+      "repo": "https://github.com/gett1/Skeuomorphic-Space-Panner",
       "product": "https://gett1.gumroad.com/l/SkeuomorphicPannerunpluginVST3",
-      "cover": "https://public-files.gumroad.com/f1wjyqbazcf20uly6h4e9cc0ofqn"
+      "cover": "/assets/products/space-panner.webp",
+      "manual": "https://github.com/gett1/Skeuomorphic-Space-Panner/blob/main/docs/Manual.pdf",
+      "changelog": "https://github.com/gett1/Skeuomorphic-Space-Panner/blob/main/CHANGELOG_1.2.0.md",
+      "features": {
+        "it": [
+          "Pad XY per bilanciamento stereo e timbro. Scorri sul pad per regolare la profondità.",
+          "In ADV, Rotation ruota l’immagine stereo da −45° a +45°. Spread ne modella la larghezza.",
+          "Quattro nodi direzionali Early Reflections e cinque ambienti grafici e sonori.",
+          "Il download include preset, manuale in italiano e guida d’installazione."
+        ],
+        "en": [
+          "XY pad for stereo balance and tone. Scroll over the pad to adjust depth.",
+          "In ADV, Rotation turns the stereo image from −45° to +45°. Spread shapes its width.",
+          "Four directional Early Reflections nodes and five visual and sonic environments.",
+          "The download includes presets, an Italian manual and an installation guide."
+        ]
+      }
     }
   ],
   "music": [
     {
       "title": "CIOVI — Don't Give Up",
-      "it": "Mixing e mastering · demo Before / After sul mio profilo SoundBetter.",
-      "en": "Mixing & mastering · Before / After demo on my SoundBetter profile.",
-      "url": "https://soundbetter.com/profiles/754557-gett1"
+      "url": "https://soundbetter.com/profiles/754557-gett1",
+      "role": {
+        "it": "Mixing e mastering",
+        "en": "Mixing and mastering"
+      }
     }
   ],
   "gallery": [
@@ -60,8 +78,8 @@
   ],
   "comparisons": [],
   "gear": [
-    "Ableton Live 12",
-    "Focusrite Scarlett 2i2 · 3rd Gen",
+    "Ableton Live 12 Suite",
+    "Audient iD2 MK3",
     "RØDE NT1",
     "HIFIMAN Sundara",
     "Pioneer DM-50",
@@ -75,5 +93,70 @@
     "Calem",
     "J4WS",
     "CLAVO"
-  ]
+  ],
+  "templates": [
+    {
+      "id": "mixing-essential",
+      "name": "Mixing Template Essential",
+      "tier": "Essential",
+      "price": 10,
+      "product": "https://gett1.gumroad.com/l/nuzxam",
+      "cover": "/assets/products/mixing-essential.webp",
+      "it": "Bus per strumenti, batteria, basso e voci, 12 return e rack nativi modificabili. Uscita stereo standard.",
+      "en": "Instrument, drum, bass and vocal buses, 12 returns and editable native racks. Standard stereo output.",
+      "guide": {
+        "it": "Set .als v1.1.0 e manuale bilingue di 23 pagine.",
+        "en": "v1.1.0 .als set and 23-page bilingual manual."
+      }
+    },
+    {
+      "id": "mastering-essential",
+      "name": "Mastering Template Essential",
+      "tier": "Essential",
+      "price": 7,
+      "product": "https://gett1.gumroad.com/l/jyczeh",
+      "cover": "/assets/products/mastering-essential.webp",
+      "it": "Saturazione, EQ, dinamica multibanda, Glue Compressor e limiting con dispositivi nativi. Uscita stereo standard.",
+      "en": "Native saturation, EQ, multiband dynamics, Glue Compressor and limiting. Standard stereo output.",
+      "guide": {
+        "it": "Set .als v1.1.0 e manuale bilingue di 13 pagine.",
+        "en": "v1.1.0 .als set and 13-page bilingual manual."
+      }
+    },
+    {
+      "id": "mixing-pro",
+      "name": "Mixing Template Pro",
+      "tier": "Pro",
+      "price": 25,
+      "product": "https://gett1.gumroad.com/l/olafh",
+      "cover": "/assets/products/mixing-pro.webp",
+      "it": "Sessione originale con 53 tracce, 12 return, catene vocali, Orion sul bus batteria e monitoring separato. Richiede plugin VST2/VST3 con licenze proprie.",
+      "en": "Original session with 53 tracks, 12 returns, vocal chains, Orion on the drum bus and separate monitoring. Requires separately licensed VST2/VST3 plugins.",
+      "guide": {
+        "it": "Set .als, manuale IT, guida rapida IT/EN e lista dipendenze.",
+        "en": ".als set, Italian manual, IT/EN quick start and dependency manifest."
+      }
+    },
+    {
+      "id": "mastering-pro",
+      "name": "Mastering Template Pro",
+      "tier": "Pro",
+      "price": 15,
+      "product": "https://gett1.gumroad.com/l/athpco",
+      "cover": "/assets/products/mastering-pro.webp",
+      "it": "Catena originale con tape, SPL, The God Particle, Ozone 12, Master Plan e Pro-L 2. Monitoring separato, disattivato all’apertura. Richiede plugin esterni con licenze proprie.",
+      "en": "Original chain with tape, SPL, The God Particle, Ozone 12, Master Plan and Pro-L 2. Separate monitoring, disabled on startup. Requires separately licensed third-party plugins.",
+      "guide": {
+        "it": "Set .als, manuale IT, guida rapida IT/EN e lista dipendenze.",
+        "en": ".als set, Italian manual, IT/EN quick start and dependency manifest."
+      }
+    }
+  ],
+  "templateRequirements": "Ableton Live 12.4.17 Suite",
+  "essentialOffer": {
+    "startsAt": "2026-12-26T00:00:00+01:00",
+    "endsAt": "2027-01-03T00:00:00+01:00",
+    "it": "Offerta Essential fino al 3 gennaio 2027, ore 00:00 CET.",
+    "en": "Essential offer through January 2, 2027 (ends January 3 at 00:00 CET)."
+  }
 }

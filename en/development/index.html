@@ -1,1 +1,60 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Development — Gettone / gett1</title><meta name="description" content="Giuseppe Ambrosino · Music production, audio engineering and software in Naples."><meta property="og:title" content="Development — Gettone / gett1"><meta property="og:description" content="Giuseppe Ambrosino · Music production, audio engineering and software in Naples."><meta property="og:url" content="https://gett1.github.io/en/development/"><meta property="og:type" content="website"><meta name="theme-color" content="#101110"><link rel="canonical" href="https://gett1.github.io/en/development/"><link rel="alternate" hreflang="it" href="https://gett1.github.io/it/development/"><link rel="alternate" hreflang="en" href="https://gett1.github.io/en/development/"><link rel="icon" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/style.css?v=delivery-1"><script defer src="/assets/main.js?v=cat-dance-2"></script></head><body><a class="skip" href="#main">Skip to content</a><header><div class="shell head"><a class="brand" href="/en/">gett<b>1</b>.</a><button class="menu" aria-expanded="false" aria-controls="nav">Menu ☰</button><nav id="nav" aria-label="Navigation"><a href="/en/">Home</a><a href="/en/music/">Music</a><a href="/en/plugins/">Plugins</a><a href="/en/expertise/">Expertise</a><a href="/en/about/">About</a><a href="/en/studio/">Studio</a><a href="/en/media/">Media</a><a aria-current="page" href="/en/development/">Development</a><a href="/en/delivery/">Delivery</a><a href="/en/contact/">Contact</a></nav><div class="lang"><a hreflang="it" href="/it/development/">IT</a><a hreflang="en" aria-current="true" href="/en/development/">EN</a></div></div></header><main id="main" class="shell"><div class="pagehead"><div class="eyebrow">07 / CODE</div><h1>Development.</h1><p>The engineering behind music: C++, JUCE and digital signal processing.</p></div><div class="grid three"><article class="card"><h3>DSP</h3><p>Research and experimentation with digital signals.</p></article><article class="card"><h3>C++ / JUCE</h3><p>Audio plugin and DAW interface development.</p></article><article class="card"><h3>VST3 / AU</h3><p>Audio formats for Windows and macOS.</p></article></div><section class="section"><div class="sectionhead"><div><div class="eyebrow">OPEN SOURCE</div><h2>Published projects</h2></div></div><div class="grid "><article class="card"><h3>Skeuomorphic Space Panner</h3><p>Shape panorama, perceived height and depth with the spatial pad. Model early reflections with SIZE, WIDTH and SEND, and explore five visual and sonic environments.</p><a class="btn " href="https://gett1.gumroad.com/l/SkeuomorphicPannerunpluginVST3">Gumroad <span aria-hidden="true">↗</span></a></article></div></section></main><footer class="shell footer"><div><a class="brand" href="/en/">gett<b>1</b>.</a><p>© 2026 Giuseppe Ambrosino · Napoli, IT</p></div><a href="https://soundbetter.com/profiles/754557-gett1" rel="noopener noreferrer" target="_blank" title="gett1 profile on SoundBetter"><img alt="gett1, Mixing Engineer on SoundBetter" src="https://d2p6ecj15pyavq.cloudfront.net/assets/SoundBetterBadge-c84cb3e75c4267f5bee41f7f617a81d9.svg" width="130" height="48" style="max-width:130px"/></a><a href="/en/contact/">Contact ↗</a></footer><!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ccfff3281f0549e885ecb64c05bba9fd"}'></script><!-- End Cloudflare Web Analytics --></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Audio development with C++ &amp; JUCE | GETT1</title>
+  <meta name="description" content="Space Panner FREE 1.2.0, stereo DSP development, download, manual and open-source changelog.">
+  <meta name="theme-color" content="#100f17">
+  <meta property="og:site_name" content="GETT1">
+  <meta property="og:title" content="Audio development with C++ &amp; JUCE | GETT1">
+  <meta property="og:description" content="Space Panner FREE 1.2.0, stereo DSP development, download, manual and open-source changelog.">
+  <meta property="og:url" content="https://gett1.github.io/en/development/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:image" content="https://gett1.github.io/assets/media/og-space-panner.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="GETT1 Space Panner FREE 1.2.0">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://gett1.github.io/en/development/">
+  <link rel="alternate" hreflang="it" href="https://gett1.github.io/it/development/">
+  <link rel="alternate" hreflang="en" href="https://gett1.github.io/en/development/">
+  <link rel="alternate" hreflang="x-default" href="https://gett1.github.io/it/development/">
+  <link rel="icon" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/style.css?v=gett1-2027">
+  <script defer src="/assets/main.js?v=gett1-2027"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="shell head">
+    <a class="brand" href="/en/">gett<b>1</b>.</a>
+    <button class="menu" aria-expanded="false" aria-controls="nav" hidden>Menu ☰</button>
+    <nav id="nav" aria-label="Navigation">
+      <a href="/en/">Home</a><a href="/en/music/">Music</a><a href="/en/plugins/">Plugins</a><a href="/en/expertise/">Expertise</a><a href="/en/about/">About</a><a href="/en/studio/">Studio</a><a href="/en/media/">Media</a><a aria-current="page" href="/en/development/">Development</a><a href="/en/delivery/">Delivery</a><a href="/en/contact/">Contact</a>
+    </nav>
+    <div class="lang" aria-label="Language">
+      <a lang="it" hreflang="it" href="/it/development/">IT</a>
+      <a lang="en" hreflang="en" aria-current="true" href="/en/development/">EN</a>
+    </div>
+  </div></header>
+  <main id="main" class="shell" tabindex="-1"><div class="pagehead"><div class="eyebrow">07 / CODE</div><h1>Development.</h1><p>The engineering behind music: C++, JUCE and digital signal processing.</p></div><div class="grid three"><article class="card"><h3>DSP</h3><p>Research and experimentation with digital signals.</p></article><article class="card"><h3>C++ / JUCE</h3><p>Audio plugin and DAW interface development.</p></article><article class="card"><h3>VST3 / AU</h3><p>Audio formats for Windows and macOS.</p></article></div><section class="section"><div class="sectionhead"><div><div class="eyebrow">OPEN SOURCE</div><h2>Published projects</h2></div></div><article class="card plugin-card">
+  <div class="art"><img src="/assets/products/space-panner.webp" alt="Skeuomorphic Space Panner" width="1005" height="566" loading="lazy" decoding="async"></div>
+  <div class="product-copy">
+    <div class="meta"><span>STEREO EFFECT</span><span class="tag">FREE 1.2.0</span></div>
+    <h3>Skeuomorphic Space Panner</h3>
+    <p>A creative stereo effect for mixing, production and sound design. Place sounds on the XY pad, adjust depth and shape the image with Rotation, Spread and four Early Reflections nodes.</p>
+    <ul class="product-features"><li>XY pad for stereo balance and tone. Scroll over the pad to adjust depth.</li><li>In ADV, Rotation turns the stereo image from −45° to +45°. Spread shapes its width.</li><li>Four directional Early Reflections nodes and five visual and sonic environments.</li><li>The download includes presets, an Italian manual and an installation guide.</li></ul>
+    <p class="product-platform">Windows x64 · VST3 | macOS 12+ (Apple Silicon / Intel) · VST3, AU, Standalone</p>
+    <div class="actions"><a class="btn primary" href="https://gett1.gumroad.com/l/SkeuomorphicPannerunpluginVST3">Download free <span aria-hidden="true">↗</span></a>
+      <a class="btn " href="https://github.com/gett1/Skeuomorphic-Space-Panner/blob/main/docs/Manual.pdf">Italian manual <span aria-hidden="true">↗</span></a><a class="btn " href="https://github.com/gett1/Skeuomorphic-Space-Panner">Documentation <span aria-hidden="true">↗</span></a><a class="btn " href="https://github.com/gett1/Skeuomorphic-Space-Panner/blob/main/CHANGELOG_1.2.0.md">Changelog <span aria-hidden="true">↗</span></a>
+    </div>
+    <p class="purchase-note">Free download on Gumroad, with an optional contribution.</p>
+  </div>
+</article></section></main>
+  <footer class="shell footer"><div><a class="brand" href="/en/">gett<b>1</b>.</a><p>© 2026 Giuseppe Ambrosino · Napoli, IT</p></div><a href="https://soundbetter.com/profiles/754557-gett1" rel="noopener noreferrer" target="_blank" title="gett1 profile on SoundBetter"><img alt="gett1, Mixing Engineer on SoundBetter" src="https://d2p6ecj15pyavq.cloudfront.net/assets/SoundBetterBadge-c84cb3e75c4267f5bee41f7f617a81d9.svg" width="130" height="48" style="max-width:130px"/></a><a href="/en/contact/">Contact ↗</a></footer>
+  <!-- Cloudflare Web Analytics -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ccfff3281f0549e885ecb64c05bba9fd"}'></script>
+</body>
+</html>
