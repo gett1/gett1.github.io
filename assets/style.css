@@ -15,3 +15,64 @@ header{background:#100f17f5}.brand{font-family:monospace;font-size:32px;letter-s
 
 /* Delivery resources */
 .delivery-card{border-color:var(--accent);padding:clamp(20px,4vw,38px)}.delivery-card h2{font-size:clamp(32px,4vw,52px)}.delivery-card .actions{margin-top:8px}.pagehead h1{overflow-wrap:anywhere} @media(min-width:851px) and (max-width:1100px){.head{gap:10px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}nav{gap:14px;flex-wrap:wrap;justify-content:center;flex:1;min-width:0}.lang{flex-shrink:0}}
+
+/* Catalogue, services and contact */
+:root{scroll-padding-top:100px}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.skip:focus{position:fixed;color:var(--ink)}
+main:focus{outline:none}
+.menu,.lang a{min-height:44px}
+.lang a{display:grid;place-items:center;min-width:40px}
+.btn{min-height:44px;background:var(--panel);color:var(--ink)}
+.btn.primary:hover{background:#d9ff9d}
+.hero p{max-width:48ch}
+.hero .actions,.service-actions,.catalogue-nav{margin-bottom:20px}
+.hero .actions{margin-bottom:0}
+.photo:after{content:none}
+.card h4{font-size:clamp(22px,3vw,27px);line-height:1.15;letter-spacing:-.03em;margin:0}
+.plugin-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:start;gap:clamp(15px,3vw,32px)}
+.plugin-card .art,.template-card .art{height:auto;aspect-ratio:1005/565}
+.plugin-card .art img,.template-card .art img{width:100%;height:auto}
+.product-copy{display:grid;gap:14px;min-width:0}
+.product-copy .actions{margin-top:0}
+.product-platform{font-weight:bold;color:var(--ink)}
+.product-features{margin:0;padding-left:1.15em;color:var(--muted)}
+.product-features li+li{margin-top:5px}
+.purchase-note{font-size:.875rem}
+.template-tier{margin-top:28px}
+.template-tier>p{margin:8px 0 16px}
+.template-price{margin-top:auto;color:var(--accent)}
+.template-card .actions{margin-top:0}
+.template-offer{margin-top:16px;border-inline-start:3px solid var(--accent);padding:8px 12px;color:var(--ink)}
+.quote-form{margin-top:24px;max-width:800px}
+.quote-form label{display:grid;gap:5px;align-content:start;color:var(--ink);font-weight:bold}
+.quote-form input,.quote-form select,.quote-form textarea{font:inherit;font-weight:normal;color:var(--ink);background:var(--bg);border:1px solid #827996;min-height:44px;width:100%;min-width:0;padding:8px}
+.quote-form textarea{resize:vertical}
+.quote-form button,.quote-form [data-quote-draft]{align-self:flex-start}
+.quote-form [role=status]:empty{display:none}
+.quote-section a:focus-visible,.template-card a:focus-visible{outline-offset:3px}
+.footer{padding:36px 40px}
+.footer img{height:48px;object-fit:contain}
+@media(max-width:850px){
+  :root{scroll-padding-top:80px}
+  .head{padding-top:8px;padding-bottom:8px}
+  .head nav{display:flex;column-gap:17px;row-gap:4px;padding-bottom:4px}
+  .head nav a{display:flex;align-items:center;min-height:36px}
+  .nav-enhanced .head nav:not(.open){display:none}
+  .nav-enhanced .head nav.open{max-height:calc(100dvh - 76px);overflow:auto;padding:5px}
+  .plugin-card{grid-template-columns:1fr}
+  .footer{padding:28px 20px}
+}
+@media(max-width:520px){
+  .hero .actions>a{flex:1}
+  .catalogue-nav>a{flex:1}
+}
+@media(prefers-reduced-motion:reduce){
+  .btn:hover,.btn:active,.gallery-button:hover img,.card:hover{transform:none}
+}
+.project-card dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0}
+.project-card dt{font-weight:bold}
+.project-card dd{color:var(--muted);margin:3px 0 0}
+@media(max-width:850px){html:not(.nav-enhanced) header{position:static}}
+@media(max-width:520px){.project-card dl{grid-template-columns:1fr}}
